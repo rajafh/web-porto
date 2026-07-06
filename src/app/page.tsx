@@ -69,7 +69,7 @@ export default async function Home() {
             <h2 style={{ fontSize: "clamp(3rem, 5vw, 5rem)", lineHeight: 1, textTransform: "uppercase" }}>
               {profile?.role_title || "POSISI / ROLE TITLE"}
             </h2>
-            <p style={{ fontSize: "1.2rem", backgroundColor: "#90E0FF", padding: "1.5rem", border: "3px solid black", boxShadow: "6px 6px 0 black", borderRadius: "8px" }}>
+            <p style={{ fontSize: "1.2rem", backgroundColor: "#90E0FF", padding: "1.5rem", border: "3px solid black", boxShadow: "6px 6px 0 black", borderRadius: "8px", textAlign: "justify" }}>
               {profile?.bio || "This is a brief bio description. Update your bio through the admin panel to tell visitors a little about yourself, what you do, and what you are passionate about."}
             </p>
             <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", marginTop: "1rem" }}>
@@ -149,7 +149,7 @@ export default async function Home() {
                       <h3 style={{ fontSize: "1.4rem", margin: "0 0 0.25rem 0", lineHeight: "1.2" }}>{exp.position}</h3>
                       <p style={{ fontWeight: 800, fontSize: "1rem", color: "#444", margin: 0 }}>{exp.company_name}</p>
                     </div>
-                    <p style={{ whiteSpace: "pre-line", fontSize: "0.95rem", margin: 0, flexGrow: 1 }}>{exp.description}</p>
+                    <p style={{ whiteSpace: "pre-line", fontSize: "0.95rem", margin: 0, flexGrow: 1, textAlign: "justify" }}>{exp.description}</p>
                   </div>
                 );
               })

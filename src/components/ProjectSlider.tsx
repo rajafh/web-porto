@@ -83,7 +83,7 @@ export default function ProjectSlider({ projects }: { projects: any[] }) {
                 )}
                 <div style={{ padding: "1.5rem", flexGrow: 1, display: "flex", flexDirection: "column", backgroundColor: "rgba(255, 255, 255, 0.4)" }}>
                   <h3 style={{ fontSize: "1.5rem", marginBottom: "0.8rem", lineHeight: 1.2 }}>{project.title}</h3>
-                  <p style={{ flexGrow: 1, marginBottom: "1.5rem", fontSize: "0.95rem" }}>{project.description}</p>
+                  <p style={{ flexGrow: 1, marginBottom: "1.5rem", fontSize: "0.95rem", textAlign: "justify" }}>{project.description}</p>
                   <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap", marginBottom: "1.5rem" }}>
                     {project.tech_stack?.map((tech: string) => (
                       <span key={tech} className="badge" style={{ fontSize: "0.75rem", backgroundColor: "black", color: "white" }}>{tech}</span>
