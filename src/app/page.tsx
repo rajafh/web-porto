@@ -87,9 +87,9 @@ export default async function Home() {
 
           {/* Right Image/Decorative */}
           <div style={{ position: "relative", display: "flex", justifyContent: "center" }}>
-            {profile?.avatar_url ? (
+            {profile?.avatar_url || "https://media.licdn.com/dms/image/v2/D5603AQFYn-aSlOo9yw/profile-displayphoto-crop_800_800/B56Z8gc5e9GcAI-/0/1782955879466?e=1787184000&v=beta&t=q3vr_DqxvirlyXpY6zbGGQtsM1yMcQ1biZVAO_vVppI" ? (
               <img
-                src={profile.avatar_url}
+                src={profile?.avatar_url || "https://media.licdn.com/dms/image/v2/D5603AQFYn-aSlOo9yw/profile-displayphoto-crop_800_800/B56Z8gc5e9GcAI-/0/1782955879466?e=1787184000&v=beta&t=q3vr_DqxvirlyXpY6zbGGQtsM1yMcQ1biZVAO_vVppI"}
                 alt="Profile"
                 className="n-shape"
                 style={{
