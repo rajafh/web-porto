@@ -24,7 +24,7 @@ export default async function ProfileAdminPage() {
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
           <label htmlFor="avatar_url" style={{ fontWeight: 'bold' }}>URL Foto Profil</label>
-          <input id="avatar_url" name="avatar_url" type="url" defaultValue={profile?.avatar_url || 'https://media.licdn.com/dms/image/v2/D5603AQFYn-aSlOo9yw/profile-displayphoto-crop_800_800/B56Z8gc5e9GcAI-/0/1782955879466?e=1787184000&v=beta&t=q3vr_DqxvirlyXpY6zbGGQtsM1yMcQ1biZVAO_vVppI'} style={{ padding: '0.75rem', border: '3px solid var(--border-color)', borderRadius: '4px' }} />
+          <input id="avatar_url" name="avatar_url" type="url" defaultValue={profile?.avatar_url || '/profile.jpg'} style={{ padding: '0.75rem', border: '3px solid var(--border-color)', borderRadius: '4px' }} />
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
           <label htmlFor="github_url" style={{ fontWeight: 'bold' }}>URL GitHub</label>

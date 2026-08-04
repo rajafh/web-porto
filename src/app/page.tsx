@@ -87,27 +87,17 @@ export default async function Home() {
 
           {/* Right Image/Decorative */}
           <div style={{ position: "relative", display: "flex", justifyContent: "center" }}>
-            {profile?.avatar_url || "https://media.licdn.com/dms/image/v2/D5603AQFYn-aSlOo9yw/profile-displayphoto-crop_800_800/B56Z8gc5e9GcAI-/0/1782955879466?e=1787184000&v=beta&t=q3vr_DqxvirlyXpY6zbGGQtsM1yMcQ1biZVAO_vVppI" ? (
-              <img
-                src={profile?.avatar_url || "https://media.licdn.com/dms/image/v2/D5603AQFYn-aSlOo9yw/profile-displayphoto-crop_800_800/B56Z8gc5e9GcAI-/0/1782955879466?e=1787184000&v=beta&t=q3vr_DqxvirlyXpY6zbGGQtsM1yMcQ1biZVAO_vVppI"}
-                alt="Profile"
-                className="n-shape"
-                style={{
-                  width: "100%", maxWidth: "400px", aspectRatio: "1/1",
-                  objectFit: "cover", borderRadius: "20px", transform: "rotate(3deg)",
-                  transition: "transform 0.3s"
-                }}
-              />
-            ) : (
-              <div className="n-shape" style={{
+            <img
+              src={profile?.avatar_url || "/profile.jpg"}
+              alt="Profile"
+              referrerPolicy="no-referrer"
+              className="n-shape"
+              style={{
                 width: "100%", maxWidth: "400px", aspectRatio: "1/1",
-                display: "flex", alignItems: "center", justifyContent: "center",
-                borderRadius: "20px", transform: "rotate(3deg)", fontSize: "2rem",
-                fontWeight: "bold", textAlign: "center", padding: "2rem"
-              }}>
-                Your Profile Photo (Add in Admin)
-              </div>
-            )}
+                objectFit: "cover", borderRadius: "20px", transform: "rotate(3deg)",
+                transition: "transform 0.3s"
+              }}
+            />
 
             {/* Decorative element */}
             <div className="n-shape" style={{
