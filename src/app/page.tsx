@@ -88,7 +88,11 @@ export default async function Home() {
           {/* Right Image/Decorative */}
           <div style={{ position: "relative", display: "flex", justifyContent: "center" }}>
             <img
-              src={profile?.avatar_url || "/profile.jpg"}
+              src={
+                profile?.avatar_url && !profile.avatar_url.includes("licdn.com")
+                  ? profile.avatar_url
+                  : "/profile.jpg"
+              }
               alt="Profile"
               referrerPolicy="no-referrer"
               className="n-shape"
