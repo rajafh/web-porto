@@ -19,7 +19,7 @@ export default async function Home() {
     supabase.from("skills").select("*").order("name", { ascending: true })
   ]);
 
-  const marqueeText = ` SOFTWARE DEVELOPER • MACHINE LEARNING ENGINEER • `;
+  const marqueeText = ` SOFTWARE DEVELOPER • DATA SCIENCE • `;
 
   return (
     <div style={{ paddingBottom: "4rem", position: "relative", overflow: "hidden" }}>
