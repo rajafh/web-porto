@@ -8,8 +8,7 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Portofolio | Neubrutalism",
-  description: "Portofolio profesional dengan desain Neubrutalism",
+  title: "Portofolio | Muhammad Raja",
 };
 
 import BackgroundGrid from "@/components/BackgroundGrid";
